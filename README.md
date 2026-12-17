@@ -1,8 +1,8 @@
 # The Perfect Iced Matcha Latte in Grams
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-brightgreen)](https://make.fun/c/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
-[![Entry](https://img.shields.io/badge/entry-iced--matcha--latte-blue)](https://make.fun/c/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
-[![Python](https://img.shields.io/badge/python-stdlib-yellow)](https://make.fun/c/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/heruruben-hub/iced-matcha-20261217/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/heruruben-hub/iced-matcha-20261217/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
 A short, precise iced matcha latte recipe written entirely in grams:
 4 g ceremonial matcha whisked with 50 g water at 75°C, layered over
